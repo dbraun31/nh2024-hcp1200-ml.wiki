@@ -1,3 +1,5 @@
+## ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQTaGMv1ulbU-j_F4d4sI-rsnvG8xlmSdi7Rw&s)
+
 Welcome to the Neurohackademy 2024 HCP1200 Emotional States Wiki page! 
 
 ### _**Using Machine Learning to Classify Emotional States in the Human Connectome Project - Hackathon Project Overview**_
@@ -41,11 +43,12 @@ _**Future Directions to examine brain ROI activation trends (correlations) betwe
 _**Use the following behavioral assessments to establish classification group ground truths:**_
 * Penn Emotion Recognition Test
 * NIH Toolbox Emotion Battery (NIHTB-EB) to examine 4 domains (17 sub-domains) of emotion:
-_* Psychological Well Being_
-_* Negative Affect_
-_* Social Relationships_
-_* Stress and Self-Efficacy_
-_* Factor Five Model of Personality (if the scores of this survey are important predictors of emotional state)_
+
+1. Psychological Well Being
+2. Negative Affect
+3. Social Relationships
+4. Stress and Self-Efficacy
+5. Factor Five Model of Personality (if the scores of this survey are important predictors of emotional state)
 
 **6. Data Format:**
 
