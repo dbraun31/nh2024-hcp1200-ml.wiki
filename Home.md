@@ -1,6 +1,6 @@
 Welcome to the Neurohackademy 2024 HCP1200 Emotional States Wiki page! 
 
-### _**Using Machine Learning to Classify Emotional States in the Human Connectome Project Dataset - Hackathon Project Overview**_
+### _**Using Machine Learning to Classify Emotional States in the Human Connectome Project - Hackathon Project Overview**_
 
 **1. Objective**:
 
